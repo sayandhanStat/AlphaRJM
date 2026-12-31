@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reward-jump-models"
+version = "0.2.0"
+description = "Reward-jump SDE-distributional model for symbolic alpha discovery"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "pandas>=1.5.0",
+    "pyyaml>=6.0",
+    "pyqlib>=0.9.6",
+    "tqdm>=4.65.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reward_jump_models*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,17 @@
+# Exact package versions used by the validated macOS CPU environment.
+torch==2.13.0
+numpy==2.5.1
+pandas==2.3.3
+matplotlib==3.11.1
+scipy==1.18.0
+pyqlib @ git+https://github.com/microsoft/qlib.git@79633dd9506ea689e5400dea0197717b5b3d74b7
+tqdm==4.70.0
+pytest==9.1.1
+PyYAML==6.0.3
+gymnasium==1.3.0
+torchgfn==1.2.1
+torch-geometric==2.8.0.post1
+torchtyping==0.1.5
+tensorboard==2.21.0
+scikit-learn==1.9.0
+lightgbm==4.7.0

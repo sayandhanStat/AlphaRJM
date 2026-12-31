@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "splits": {
+    "train": ["2010-01-01", "2020-12-31"],
+    "validation": ["2021-01-01", "2021-12-31"],
+    "test": ["2022-01-01", "2024-12-31"]
+  },
+  "targets": {
+    "main": {
+      "label_days": 20,
+      "expression": "Ref(CLOSE,-20)/CLOSE-1",
+      "max_future_days": 30
+    },
+    "long_horizon": {
+      "label_days": 42,
+      "expression": "Ref(CLOSE,-42)/CLOSE-1",
+      "max_future_days": 52
+    }
+  },
+  "training_budgets": {
+    "alphaqcm": {
+      "unit": "terminal_formula_episodes",
+      "value": 10000
+    },
+    "alphasage": {
+      "unit": "terminal_formula_episodes",
+      "value": 10000
+    },
+    "alpharjm": {
+      "unit": "terminal_formula_episodes",
+      "value": 10000
+    }
+  },
+  "pool_capacity": 50,
+  "main_benchmark": {
+    "universes": ["csi300", "csi500", "csi800"],
+    "seeds": [0],
+    "metrics": ["IC", "ICIR", "RIC", "RICIR"],
+    "standard_deviation_ddof": 1,
+    "alpharjm_presets": {
+      "csi300": "default",
+      "csi500": "default",
+      "csi800": "historical_effective"
+    }
+  },
+  "csi1000_appendix": {
+    "seeds": [0],
+    "metrics": ["IC", "ICIR", "RIC", "RICIR"],
+    "standard_deviation_ddof_in_reported_paper_table": 0,
+    "alpharjm_preset": "historical_effective",
+    "neural_ode_and_sde_reported": false
+  },
+  "long_horizon_benchmark": {
+    "universes": ["csi300", "csi500"],
+    "seed": 0,
+    "metrics": ["IC", "RIC"],
+    "alpharjm_presets": {
+      "csi300": "default",
+      "csi500": "default"
+    }
+  }
+}

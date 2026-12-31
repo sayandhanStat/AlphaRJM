@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "description": "Qlib CN provider snapshot used for the reported Chinese-universe experiments",
+  "calendar": {
+    "first": "2000-01-04",
+    "last": "2026-07-31",
+    "lines": 6440,
+    "sha256": "dd07381df6da4f5bbc43d3acc35355f6b2d20eb7553e8439f61aa0c97c3b5ffe"
+  },
+  "instruments": {
+    "csi300": {
+      "lines": 16198,
+      "sha256": "1089f55eddaf0138153ec001fcab7a190d44e3984e5f87ecc78b83f3cfe376c4"
+    },
+    "csi500": {
+      "lines": 22503,
+      "sha256": "8c5a3652a4d541996ff9977ffa9da5221d2462fbb350ca0efc4e9d526c0612c7"
+    },
+    "csi800": {
+      "lines": 59207,
+      "sha256": "a475d6a2e741c844773c9de3f303a159e6450cad931b0a16ceb0ee4b6997555f"
+    },
+    "csi1000": {
+      "lines": 33008,
+      "sha256": "04a712a382e2926f0b272ca16be127440dac6f7d869bc488741ff7b2a2adb3d3"
+    }
+  },
+  "feature_tree": {
+    "files": 61260,
+    "sha256": "a13f15864ef4e6cf16619a491a5a20d1f67f14c6c05c727540b518080b0a8d6b",
+    "algorithm": "sha256 over qlib-feature-tree-v1 NUL prefix followed by each sorted relative .day.bin path length/path and file length/bytes"
+  }
+}
