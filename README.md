@@ -244,6 +244,4 @@ python scripts/plot_cumulative_returns.py --input-root results/csi500 \
   --output-prefix results/figures/csi500_seed0 --seeds 0 --title CSI500
 ```
 
-See `REPRODUCIBILITY.md` for the complete protocol and metric definitions.
-Third-party attribution and the outstanding upstream license-text caveat are
-recorded in `THIRD_PARTY_NOTICE.md`.
+
